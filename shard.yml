@@ -1,0 +1,10 @@
+name: ara5155
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Casual Mobile Games Planner — Local casual mobile games planner with goals, tasks, deadlines and on-device reminders (ARA 5155, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5155:
+    main: src/main.cr
